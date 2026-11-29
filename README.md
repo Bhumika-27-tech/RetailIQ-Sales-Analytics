@@ -31,7 +31,6 @@ Install the required dependencies:
 ```bash
 python -m pip install -r requirements.txt
 ```
-
 Run the application:
 
 ```bash
