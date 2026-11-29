@@ -1,19 +1,43 @@
-# RetailIQ
-Interactive retail analytics portfolio demo using Python, Pandas, SQLite, Streamlit and Plotly. The 2,000 transactions are synthetic, not actual business records.
+# RetailIQ | Sales Analytics Dashboard
 
-## Run locally
-Install Python 3.10+ and open this folder in a terminal.
+RetailIQ is an interactive business intelligence dashboard designed to analyze retail sales, track business performance, and explore product and regional sales trends.
 
-```sh
+## Key Features
+
+- Interactive dashboard with revenue, profit, orders, and profit margin KPIs.
+- Sales analysis by region, category, and date range.
+- Monthly sales trends and product performance analysis.
+- Interactive charts and data visualizations.
+- Filtered data export in CSV format.
+
+## Tech Stack
+
+- Python
+- Pandas
+- SQL (SQLite)
+- Streamlit
+- Plotly
+
+## Dataset
+
+The project uses 2,000 synthetic retail transactions from January to December 2025, including product, category, region, revenue, and profit information.
+
+The dataset is simulated for learning and portfolio demonstration purposes. Profit excludes operating expenses.
+
+## Getting Started
+
+Install the required dependencies:
+
+```bash
 python -m pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
 python -m streamlit run app.py
 ```
 
-## Features
-Revenue, profit, orders and margin KPIs; date, region and category filters; monthly, category, product and regional charts; dynamic findings; CSV export. The SQL file provides additional example queries for a sales table. The app loads the CSV into an in-memory SQLite database for product aggregation.
+## Project Purpose
 
-## Data and methodology
-Each row represents one simulated order. Revenue is quantity times discounted unit price; profit subtracts product cost (not operating expenses). Profit margin is total profit divided by total revenue. Run `python generate_data.py` to recreate the seeded dataset. Results illustrate the workflow and do not establish real-world business findings.
-
-## Portfolio and interview preparation
-AI-assisted starter project. Run, test and customize before publishing. Explain how filters work, why weighted profit margin is used, how GROUP BY aggregates rows, and why synthetic data limits conclusions. Power BI is not included.
+This AI-assisted portfolio project demonstrates retail data analysis, SQL queries, interactive visualization, and business intelligence dashboard development.
