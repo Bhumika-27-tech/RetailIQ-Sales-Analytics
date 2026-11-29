@@ -38,6 +38,3 @@ Run the application:
 python -m streamlit run app.py
 ```
 
-## Project Purpose
-
-This AI-assisted portfolio project demonstrates retail data analysis, SQL queries, interactive visualization, and business intelligence dashboard development.
